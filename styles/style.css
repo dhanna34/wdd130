@@ -1,10 +1,10 @@
 /* Base styles */
 :root {
-  --primary-color: #1f4e79;
+  --primary-color: #0d8aff;
   --secondary-color: #b80cfc;
   --accent-color: #f4b41a;
-  --text-color: #3cdf0a;
-  --light-color: #e72e2e;
+  --text-color: #0d8aff;
+  --light-color: #f7f7f7;
 }
 
 * {
